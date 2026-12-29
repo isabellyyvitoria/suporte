@@ -24,13 +24,13 @@ var CHAMADOS = [
     resumo: "Mouse sem fio parou de funcionar",
     mensagem: "Oi, meu mouse parou do nada no meio da manhã. Ontem estava funcionando. O teclado, que também é sem fio, continua normal. Estou usando só o Tab para me virar aqui na recepção.",
     opcoes: [
-      { texto: "Trocar a pilha do mouse e conferir se o receptor USB está bem encaixado.", certa: true },
+      { texto: "Verificar a bateria ou pilha do mouse e conferir a conexão, seja pelo receptor USB ou pelo Bluetooth.", certa: true },
       { texto: "Comprar um mouse novo e descartar o atual, porque mouse sem fio não tem conserto.", certa: false },
       { texto: "Reinstalar o Windows para o sistema reconhecer o mouse de novo.", certa: false },
       { texto: "Trocar a senha do Wi-Fi da empresa, porque o mouse pode ter perdido a conexão com a rede.", certa: false }
     ],
-    explicacao: "Mouse sem fio que para de repente, com o teclado funcionando, quase sempre é pilha fraca ou receptor USB. É o teste mais simples e barato — e mouse sem fio não usa o Wi-Fi da empresa, usa o próprio receptor.",
-    acerto: "Pilha trocada, mouse respondendo na hora. A recepção voltou ao normal em dois minutos."
+    explicacao: "Mouse sem fio que para de repente, com o teclado funcionando, pede primeiro a verificação mais simples: bateria ou pilha e a conexão com o computador, seja por receptor USB bem encaixado ou por pareamento Bluetooth. Nem todo mouse sem fio usa receptor USB, e nenhum deles depende do Wi-Fi da empresa para funcionar.",
+    acerto: "Bateria verificada e conexão restabelecida. O mouse voltou a responder e a recepção seguiu trabalhando."
   },
   {
     numero: 1044, nome: "Equipe de vendas", setor: "Comercial", prioridade: 4,
@@ -81,7 +81,7 @@ var CHAMADOS = [
       { texto: "Desativar o antivírus, porque ele costuma segurar e-mail na saída.", certa: false },
       { texto: "Pedir para ela reenviar tudo de novo, várias vezes, até o servidor aceitar.", certa: false }
     ],
-    explicacao: "Caixa de correio cheia bloqueia o envio e mantém o recebimento por um tempo — exatamente o sintoma relatado. Arquivar o histórico e liberar cota resolve sem perder mensagens nem criar conta nova.",
+    explicacao: "O aviso de caixa cheia é a pista principal: ao atingir a cota, o serviço de e-mail pode restringir o envio, o recebimento ou ambos, conforme a plataforma e a configuração da conta. Verificar o tamanho da caixa, arquivar o histórico e liberar espaço trata a causa sem perder mensagens nem criar conta nova.",
     acerto: "Caixa arquivada e espaço liberado. Os e-mails presos saíram de uma vez."
   },
   {

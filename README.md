@@ -2,7 +2,7 @@
 
 **Doze chamados, um plantão. Você é o suporte.**
 
-Simulação interativa de um plantão de suporte técnico: uma fila de chamados chega de uma vez, cada um com uma pessoa esperando do outro lado, e nem todo problema é o que parece no primeiro relato. Quem joga decide a ordem de atendimento, escolhe o primeiro passo de cada chamado e fecha o plantão com um relatório do próprio desempenho.
+Simulação interativa de um plantão de suporte técnico corporativo: uma fila de chamados chega de uma vez, cada um com uma pessoa esperando do outro lado, e nem todo problema é o que parece no primeiro relato. Quem joga precisa decidir sob pressão — organizar a fila, priorizar pelo impacto, diagnosticar antes de agir e escolher o primeiro passo de cada atendimento — até fechar o plantão com um relatório do próprio desempenho.
 
 ![Você é o suporte — simulação interativa de plantão](assets/previa.svg)
 
@@ -24,17 +24,17 @@ Simulação interativa de um plantão de suporte técnico: uma fila de chamados 
 
 Quem trabalha com suporte técnico sabe que o chamado raramente chega sozinho — e raramente chega descrito do jeito que o problema realmente é.
 
-Na prática, o atendimento exige decidir rápido: qual chamado atende primeiro, o que verificar antes de mexer em qualquer configuração e como responder sem criar um problema maior que o original. Um atalho que parece economizar tempo, como formatar um computador sem diagnosticar ou liberar um acesso sem critério, costuma voltar no dia seguinte em forma de retrabalho — ou de risco para a empresa.
+No suporte corporativo, o atendimento exige decidir rápido e com critério: qual chamado atender primeiro, o que verificar antes de mexer em qualquer configuração, quando escalar um incidente e como responder sem criar um problema maior que o original. Um atalho que parece economizar tempo, como formatar um computador sem diagnosticar ou liberar um acesso sem critério, costuma voltar no dia seguinte em forma de retrabalho — ou de risco para a empresa.
 
 Ao mesmo tempo, é difícil treinar esse julgamento fora do trabalho real. Os conceitos de suporte aparecem separados nos estudos, mas no plantão eles chegam misturados: prioridade, diagnóstico, comunicação com o usuário e segurança, tudo na mesma fila.
 
 ## 03. Objetivo do projeto
 
-Criar uma simulação curta e completa de um plantão de suporte, em que cada decisão tem consequência visível: a ordem escolhida afeta a satisfação de quem espera, e o primeiro passo escolhido define se o chamado fecha de primeira ou vira retrabalho.
+Criar uma simulação curta e completa de um plantão de suporte corporativo, em que cada decisão tem consequência visível: a ordem escolhida afeta a satisfação de quem espera, a priorização protege os serviços mais críticos e o primeiro passo escolhido define se o chamado fecha de primeira ou vira retrabalho.
 
 O projeto busca:
 
-* Praticar a triagem de uma fila de chamados pelo impacto, não pela ordem de chegada.
+* Praticar a triagem e a priorização de uma fila de chamados pelo impacto e pela urgência, não pela ordem de chegada.
 * Treinar o diagnóstico antes da ação: ler o relato, separar sintoma de causa e começar pela verificação certa.
 * Reforçar boas práticas de atendimento e de segurança da informação no contato com o usuário.
 * Mostrar, no relatório final, onde o raciocínio acertou e onde um atalho custaria caro.
@@ -47,11 +47,11 @@ Doze chamados chegam ao mesmo tempo, cada um com número, resumo, nome e setor d
 
 ### 2. Triagem pelo impacto
 
-Antes de abrir um chamado, é preciso pensar em quantas pessoas estão paradas por causa dele. Atender um problema simples enquanto um chamado urgente espera custa satisfação — e a simulação registra isso.
+Antes de abrir um chamado, é preciso pensar em quantas pessoas estão paradas por causa dele e qual serviço está comprometido. Atender um problema simples enquanto um chamado crítico espera custa satisfação e confiança — e a simulação registra isso, como aconteceria em uma operação de suporte de verdade.
 
 ### 3. O primeiro passo de cada chamado
 
-Ao abrir um chamado, aparece a mensagem de quem pediu ajuda, do jeito que ela chegaria no suporte, com quatro caminhos possíveis de atendimento. Só um é o procedimento certo para começar. Os cenários passam por conectividade, contas e acessos, impressão, e-mail, periféricos, telefonia e segurança da informação.
+Ao abrir um chamado, aparece a mensagem de quem pediu ajuda, do jeito que ela chegaria no suporte, com quatro caminhos possíveis de atendimento. Só um é o procedimento certo para começar. Os cenários passam por conectividade, contas e acessos, impressão, e-mail, periféricos, telefonia e segurança da informação — o repertório típico do primeiro nível de suporte em uma empresa.
 
 ### 4. Retorno imediato
 
@@ -131,7 +131,7 @@ A pontuação e a satisfação são recursos de aprendizagem para tornar as cons
 
 ## 10. Por que isso importa
 
-Suporte técnico é, muitas vezes, a porta de entrada de quem começa em TI — e é também onde a empresa sente, no dia a dia, a qualidade de quem atende. Este projeto mostra esse trabalho do lado de dentro: priorizar, diagnosticar, comunicar e fechar o chamado sem criar o próximo.
+Suporte técnico é, muitas vezes, a porta de entrada de quem começa em TI — e é também onde a empresa sente, no dia a dia, a qualidade de quem atende. Este projeto mostra esse trabalho do lado de dentro: decidir diante de vários chamados ao mesmo tempo, priorizar pelo impacto, diagnosticar antes de intervir, comunicar com quem espera e fechar o chamado sem criar o próximo.
 
 É um retrato prático da minha formação em Redes de Computadores aplicado ao atendimento: técnica com critério, e critério com responsabilidade pelo usuário.
 
