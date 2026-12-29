@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Você é o suporte — simulação interativa de plantão">
+  <rect width="1280" height="420" fill="#0b2a5b"/>
+  <rect x="0" y="396" width="1280" height="24" fill="#f2c063"/>
+  <circle cx="1120" cy="110" r="150" fill="#123a75"/>
+  <circle cx="1120" cy="110" r="96" fill="#0b2a5b"/>
+  <text x="90" y="150" font-family="Archivo, Arial, sans-serif" font-size="30" font-weight="600" fill="#9dbde8" letter-spacing="4">SIMULAÇÃO DE PLANTÃO</text>
+  <text x="88" y="238" font-family="Archivo, Arial, sans-serif" font-size="84" font-weight="800" fill="#ffffff">Você é o suporte</text>
+  <text x="90" y="310" font-family="Archivo, Arial, sans-serif" font-size="34" fill="#dbe7f7">Doze chamados, um plantão. Triagem, diagnóstico e atendimento.</text>
+</svg>

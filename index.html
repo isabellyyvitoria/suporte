@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Simulação interativa de plantão de suporte técnico: triagem de chamados, diagnóstico e atendimento ao usuário." />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#0b2a5b" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a1220" />
+    <link rel="icon" href="data:," />
+    <title>Você é o suporte</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="pagina">
+      <div class="topo">
+        <div class="marca">Você é o suporte <span>· simulação de plantão</span></div>
+        <div class="plantao-hora" id="relogio" aria-live="off">plantão começa às <strong>08:00</strong></div>
+      </div>
+      <hr class="regua" />
+
+      <!-- Tela inicial -->
+      <section id="tela-inicio">
+        <h1>Doze chamados, um plantão. <span class="destaque">Você é o suporte.</span></h1>
+        <p class="intro">
+          Desenvolvi esta simulação a partir do trabalho real de suporte técnico: uma fila de chamados
+          chega de uma vez, cada um com uma pessoa esperando do outro lado, e nem todo problema é o que
+          parece no primeiro relato.
+        </p>
+        <p class="intro-suave">
+          Seu trabalho é ler cada chamado, decidir a ordem de atendimento e escolher o primeiro passo
+          certo — sem formatar computador à toa, sem pedir senha de ninguém e sem deixar o chamado
+          crítico esperando enquanto resolve o mouse sem fio.
+        </p>
+
+        <div class="como">
+          <div>
+            <div class="n">1</div>
+            <p><strong>Faça a triagem da fila</strong>
+            <span>Leia os resumos e atenda primeiro o que trava o trabalho de mais gente. Chamado urgente esperando custa satisfação.</span></p>
+          </div>
+          <div>
+            <div class="n">2</div>
+            <p><strong>Escolha o primeiro passo</strong>
+            <span>Em cada chamado, quatro caminhos possíveis. Só um é o procedimento certo para começar.</span></p>
+          </div>
+          <div>
+            <div class="n">3</div>
+            <p><strong>Feche o plantão</strong>
+            <span>No fim, você recebe o relatório: resolvidos de primeira, satisfação média e a revisão de cada erro. Acerto vale 100 pontos, com bônus por triagem certa e por atender o urgente sem demora — o máximo é 1.500.</span></p>
+          </div>
+        </div>
+
+        <div class="acoes-inicio">
+          <button class="btn" id="btn-comecar" type="button">Começar o plantão</button>
+          <button class="btn secundario btn-som" type="button" aria-pressed="true">Som: ligado</button>
+        </div>
+      </section>
+
+      <!-- Jogo -->
+      <section id="tela-jogo" class="oculto">
+        <div class="ferramentas">
+          <button class="btn secundario btn-som" type="button" aria-pressed="true">Som: ligado</button>
+          <button class="btn secundario" id="btn-reiniciar" type="button">Reiniciar plantão</button>
+        </div>
+        <div class="placar" role="group" aria-label="Placar do plantão">
+          <div><div class="valor" id="p-resolvidos">0/12</div><div class="rotulo">Resolvidos</div></div>
+          <div><div class="valor" id="p-pontos">0</div><div class="rotulo">Pontos</div></div>
+          <div><div class="valor" id="p-satisfacao">—</div><div class="rotulo">Satisfação</div></div>
+          <div><div class="valor" id="p-hora">08:00</div><div class="rotulo">Hora</div></div>
+        </div>
+
+        <div id="area-fila">
+          <h2 class="secao" id="titulo-fila" tabindex="-1">Fila de chamados</h2>
+          <p class="secao-nota" id="nota-fila">Escolha qual chamado atender agora. Pense no impacto: quantas pessoas estão paradas por causa de cada um?</p>
+          <div class="fila" id="fila"></div>
+        </div>
+
+        <div id="area-chamado" class="oculto"></div>
+      </section>
+
+      <!-- Relatório -->
+      <section id="tela-fim" class="oculto">
+        <h2 class="secao">Relatório do plantão</h2>
+        <div class="cartao cartao-relatorio">
+          <p class="relatorio-nota" id="fim-titulo" tabindex="-1"></p>
+          <div class="estrelas" id="fim-estrelas" role="img" aria-label="Avaliação em estrelas"></div>
+          <p class="fim-texto" id="fim-texto"></p>
+          <div class="placar placar-relatorio">
+            <div><div class="valor" id="f-acertos"></div><div class="rotulo">De primeira</div></div>
+            <div><div class="valor" id="f-pontos"></div><div class="rotulo">Pontos</div></div>
+            <div><div class="valor" id="f-satisfacao"></div><div class="rotulo">Satisfação</div></div>
+            <div><div class="valor" id="f-hora"></div><div class="rotulo">Encerramento</div></div>
+          </div>
+        </div>
+
+        <h2 class="secao" id="revisao-titulo">Revisão dos chamados</h2>
+        <p class="secao-nota" id="revisao-nota"></p>
+        <div class="revisao" id="revisao"></div>
+
+        <div class="rodape-cartao">
+          <button class="btn" id="btn-de-novo" type="button">Fazer outro plantão</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="assinatura">
+        <strong>Isabelly Santos</strong> · técnica em Redes de Computadores e fundadora do TIABC Vagas
+      </div>
+      <nav aria-label="Perfis da autora">
+        <a href="https://www.linkedin.com/in/isabellysvantos" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/isabellyyvitoria" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
