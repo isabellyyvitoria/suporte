@@ -4,9 +4,11 @@ Doze chamados, um plantão. Você é o suporte.
 
 Simulação interativa de um plantão de suporte técnico corporativo. O objetivo é organizar uma fila de chamados, avaliar prioridades, diagnosticar situações e escolher o primeiro procedimento adequado para cada atendimento.
 
-[**▶ Acessar simulação**](https://isabellyyvitoria.github.io/suporte/)
-
 ---
+
+## Demonstração
+
+[**▶ Acessar simulação**](https://isabellyyvitoria.github.io/suporte/)
 
 ## 1. Visão geral
 
